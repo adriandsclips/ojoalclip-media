@@ -883,14 +883,18 @@
    "campaña": "SourJacks",
    "archivo": "clips/SourJacks-04.mp4",
    "texto": "#SourJacksPartner Splink just speedran the SourJacks Showdown gaming gauntlet without dropping the bag 🏃‍♂️ fastest time of the episode? #sourjacks #jasontheween #sourjacksshowdown",
-   "estado": "planificado",
+   "estado": "publicado",
    "fuente": "8.mp4",
    "escena": [
     54.7,
     92.4
    ],
    "duracion": 37.7,
-   "texto_pantalla": "Fastest time wins the episode. Watch Splink go"
+   "texto_pantalla": "Fastest time wins the episode. Watch Splink go",
+   "tiktok": "https://www.tiktok.com/@ojo.al.clip/video/7714729335021751591",
+   "publicado": "2026-12-02T15:29:44Z",
+   "limite": "2026-12-02T15:59:44Z",
+   "buffer_post": "6b103967f2991563b525dd37"
   },
   {
    "id": "SourJacks-05",
