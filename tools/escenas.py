@@ -111,7 +111,7 @@ def cortar(camp, fuente, ini, fin, texto, caption):
     nums = [int(x.split("-")[-1]) for x in existing if x.split("-")[-1].isdigit()]
     cid = f"{camp}-{max(nums + [0]) + 1:02d}"
     out = ROOT / "clips" / f"{cid}.mp4"
-    s = subs(f, ini, dur, out.with_suffix(".subs.ass"), C.get("idioma", "en"))
+    s = subs(f, ini, dur, out.with_suffix(".subs.ass"), C.get("idioma", "en")) if C.get("subtitulos", True) else None
     M = C.get("marca") or {}
     render(f, out, ini, dur, text=texto or None, seed=len(existing) + 1, text_y=C.get("texto_y", 300), subs_ass=s,
            watermark=(ROOT / M["archivo"]) if M else None, wm_opacity=M.get("opacidad", 0.10),
