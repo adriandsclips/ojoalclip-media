@@ -465,7 +465,7 @@
           53.9
         ]
       ],
-      "presupuesto": "02-12: 341,29 $ libres de 2.000 $ (82,9 % gastado); activa, admisión abierta. Ritmo ~107 $/día desde el 27-11: puede cruzar el 90 % en 1-2 días."
+      "presupuesto": "03-12: 1.522 $ gastados de 2.000 $ (76,1 %; baja desde el 82,9 % del 02-12, probablemente por envíos rechazados); ~478 $ libres; activa, admisión abierta."
     }
   },
   "cola": [
@@ -972,7 +972,7 @@
       "campaña": "InternetGirl",
       "archivo": "clips/InternetGirl-09.mp4",
       "texto": "Wait for the drop. Internet Girl live on On The Radar 🔊 @internetgirlmusic #InternetGirl #SoldOut",
-      "estado": "publicado",
+      "estado": "entregado",
       "fuente": "IG_OTR.mp4",
       "escena": [
         214.0,
@@ -984,7 +984,7 @@
       "publicado": "2026-12-02T21:59:25Z",
       "limite": "2026-12-02T22:29:25Z",
       "buffer_post": "6b1094bcb5555591eda08482",
-      "nota": "02-12 23:33: cierre sin verificar (navegador del PC sin conexión); se deja en 'publicado' para que la próxima ventana lo compruebe (B2)."
+      "nota": "03-12 08:50: figura en los envíos de Content Rewards (pending/tracking, enviado 22:02 UTC)."
     },
     {
       "id": "InternetGirl-10",
@@ -1030,25 +1030,28 @@
     }
   ],
   "dia": {
-    "fecha": "2026-12-02",
+    "fecha": "2026-12-03",
     "plan": [
       {
         "ventana": "13:00",
-        "clip_id": null,
-        "campaña": null,
-        "nota": "hueco (la rueda de 3 se decidió a las 13:15)"
+        "clip_id": "SourJacks-05",
+        "campaña": "SourJacks",
+        "borrador_buffer": null,
+        "nota": "borrador sin crear: Buffer desconectado (401) el 03-12 a las 08:50; crear el borrador al publicar si Buffer vuelve"
       },
       {
         "ventana": "16:30",
-        "clip_id": "SourJacks-04",
-        "campaña": "SourJacks",
-        "borrador_buffer": "6b0fe4f26a53afa0e2e56be2"
+        "clip_id": "InternetGirl-10",
+        "campaña": "InternetGirl",
+        "borrador_buffer": null,
+        "nota": "borrador sin crear: Buffer desconectado (401) el 03-12 a las 08:50; crear el borrador al publicar si Buffer vuelve"
       },
       {
         "ventana": "23:00",
-        "clip_id": "InternetGirl-09",
-        "campaña": "InternetGirl",
-        "borrador_buffer": "6b10112b96af496e347cbfcc"
+        "clip_id": "KingsCourt-01",
+        "campaña": "KingsCourt",
+        "borrador_buffer": null,
+        "nota": "borrador sin crear: Buffer desconectado (401) el 03-12 a las 08:50; crear el borrador al publicar si Buffer vuelve"
       }
     ]
   },
