@@ -777,9 +777,12 @@
       "campaña": "KingsCourt",
       "archivo": "clips/KingsCourt-01.mp4",
       "texto": "\"People price a lot of stuff, sell very little\" 💯 @TheGapKing1 #thekingscourt #entrepreneur #ecommerce #business",
-      "estado": "en_stock",
+      "estado": "publicado",
       "fuente": "kc_pricing.mp4",
-      "nota": "cancelado el 26-11 (campaña retirada por idioma); sin publicar"
+      "tiktok": "https://www.tiktok.com/@ojo.al.clip/video/7715200839693995297",
+      "publicado": "2026-12-03T21:59:26Z",
+      "limite": "2026-12-03T22:29:26Z",
+      "buffer_post": "6b11e63d937dd5358c180015"
     },
     {
       "id": "KingsCourt-02",
@@ -1056,7 +1059,7 @@
         "clip_id": "KingsCourt-01",
         "campaña": "KingsCourt",
         "borrador_buffer": null,
-        "nota": "borrador sin crear: Buffer desconectado (401) el 03-12 a las 08:50; crear el borrador al publicar si Buffer vuelve"
+        "nota": "publicado 22:59 (sin borrador; post Buffer 6b11e63d937dd5358c180015)"
       }
     ]
   },
