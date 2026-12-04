@@ -221,7 +221,8 @@
           374.0,
           402.0
         ]
-      ]
+      ],
+      "presupuesto": "04-12: 14,73 $ gastados de 1.750 $ (0,8 %); activa, admisión abierta; termina el 18-12."
     },
     "Emma": {
       "nombre": "Card Breaks with Emma Roberts | Fanatics Live",
@@ -395,7 +396,8 @@
         "kc_sponsor.mp4",
         "kc_fiverr.mp4",
         "kc_reels.mp4"
-      ]
+      ],
+      "presupuesto": "04-12: 6,87 $ gastados de 1.000 $ (0,7 %); activa, admisión abierta."
     },
     "SourJacks": {
       "nombre": "Clip JasonTheWeen",
@@ -465,7 +467,7 @@
           53.9
         ]
       ],
-      "presupuesto": "03-12: 1.522 $ gastados de 2.000 $ (76,1 %; baja desde el 82,9 % del 02-12, probablemente por envíos rechazados); ~478 $ libres; activa, admisión abierta."
+      "presupuesto": "04-12: 1.563 $ gastados de 2.000 $ (78,2 %); ~437 $ libres; activa, admisión abierta."
     }
   },
   "cola": [
@@ -789,7 +791,7 @@
       "campaña": "KingsCourt",
       "archivo": "clips/KingsCourt-02.mp4",
       "texto": "Build the business around the life you want 🌊 @TheGapKing1 #thekingscourt #entrepreneur #ecommerce #business",
-      "estado": "en_stock",
+      "estado": "planificado",
       "fuente": "kc_life.mp4"
     },
     {
@@ -905,7 +907,7 @@
       "campaña": "SourJacks",
       "archivo": "clips/SourJacks-05.mp4",
       "texto": "#SourJacksPartner A2 Guapo digging for the golden bag on SourJacks Showdown... then he says he's color blind 😭 #sourjacks #jasontheween #sourjacksshowdown",
-      "estado": "en_stock",
+      "estado": "planificado",
       "fuente": "7.mp4",
       "escena": [
         16.8,
@@ -1013,7 +1015,7 @@
       "campaña": "InternetGirl",
       "archivo": "clips/InternetGirl-11.mp4",
       "texto": "Internet Girl on their first US tour, live on On The Radar 🎸 @internetgirlmusic #InternetGirl #SoldOut",
-      "estado": "en_stock",
+      "estado": "planificado",
       "fuente": "IG_OTR.mp4",
       "escena": [
         333.0,
@@ -1038,28 +1040,25 @@
     }
   ],
   "dia": {
-    "fecha": "2026-12-03",
+    "fecha": "2026-12-04",
     "plan": [
       {
         "ventana": "13:00",
-        "clip_id": "SourJacks-05",
-        "campaña": "SourJacks",
-        "borrador_buffer": null,
-        "nota": "borrador sin crear: Buffer desconectado (401) el 03-12 a las 08:50; crear el borrador al publicar si Buffer vuelve | 16:30: no consta publicación en Buffer ni en el estado; SourJacks-05 sigue en_stock"
+        "clip_id": "InternetGirl-11",
+        "campaña": "InternetGirl",
+        "borrador_buffer": "6b127b9d8bc82fb2c61bae53"
       },
       {
         "ventana": "16:30",
-        "clip_id": "InternetGirl-10",
-        "campaña": "InternetGirl",
-        "borrador_buffer": null,
-        "nota": "publicado 17:14 (sin borrador; post Buffer 6b1194d60e4296bf98f8ab0f)"
+        "clip_id": "KingsCourt-02",
+        "campaña": "KingsCourt",
+        "borrador_buffer": "6b127b9ed629580522a06008"
       },
       {
         "ventana": "23:00",
-        "clip_id": "KingsCourt-01",
-        "campaña": "KingsCourt",
-        "borrador_buffer": null,
-        "nota": "publicado 22:59 (sin borrador; post Buffer 6b11e63d937dd5358c180015)"
+        "clip_id": "SourJacks-05",
+        "campaña": "SourJacks",
+        "borrador_buffer": "6b127b9f573513550140a746"
       }
     ]
   },
