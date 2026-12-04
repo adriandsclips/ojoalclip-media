@@ -801,8 +801,12 @@
       "campaña": "KingsCourt",
       "archivo": "clips/KingsCourt-02.mp4",
       "texto": "Build the business around the life you want 🌊 @TheGapKing1 #thekingscourt #entrepreneur #ecommerce #business",
-      "estado": "planificado",
-      "fuente": "kc_life.mp4"
+      "estado": "publicado",
+      "fuente": "kc_life.mp4",
+      "tiktok": "https://www.tiktok.com/@ojo.al.clip/video/7715471428614688039",
+      "publicado": "2026-12-04T15:29:22Z",
+      "limite": "2026-12-04T15:59:22Z",
+      "buffer_post": "6b12dc51cfe5fd69f97854f3"
     },
     {
       "id": "KingsCourt-03",
