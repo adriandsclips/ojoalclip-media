@@ -926,7 +926,7 @@
    "campaña": "SourJacks",
    "archivo": "clips/SourJacks-05.mp4",
    "texto": "#SourJacksPartner A2 Guapo digging for the golden bag on SourJacks Showdown... then he says he's color blind 😭 #sourjacks #jasontheween #sourjacksshowdown",
-   "estado": "planificado",
+   "estado": "publicado",
    "fuente": "7.mp4",
    "escena": [
     16.8,
@@ -934,7 +934,11 @@
    ],
    "duracion": 18.8,
    "texto_pantalla": "Find the golden bag before the clock runs out",
-   "nota": "04-12: la ventana de las 23:00 no se ejecutó (no se publicó; el borrador de Buffer sigue vivo). Se replanifica el 05-12 a las 16:30 con el mismo borrador."
+   "nota": "04-12: la ventana de las 23:00 no se ejecutó (no se publicó; el borrador de Buffer sigue vivo). Se replanifica el 05-12 a las 16:30 con el mismo borrador.",
+   "tiktok": "https://www.tiktok.com/@ojo.al.clip/video/7715842506025405735",
+   "publicado": "2026-12-05T15:29:22Z",
+   "limite": "2026-12-05T15:59:22Z",
+   "buffer_post": "6b142dd2d6128a66acb85bda"
   },
   {
    "id": "SourJacks-06",
