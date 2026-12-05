@@ -477,7 +477,8 @@
           53.9
         ]
       ],
-      "presupuesto": "04-12: 1.563 $ gastados de 2.000 $ (78,2 %); ~437 $ libres; activa, admisión abierta."
+      "presupuesto": "04-12: 1.563 $ gastados de 2.000 $ (78,2 %); ~437 $ libres; activa, admisión abierta.",
+      "presupuesto_05_12": "2.000 $; 1.705 $ gastados (85,3 %), ~295 $ libres. Sale de la rueda al llegar al 90 % (o < 150 $)."
     }
   },
   "cola": [
@@ -813,7 +814,7 @@
       "campaña": "KingsCourt",
       "archivo": "clips/KingsCourt-03.mp4",
       "texto": "The platform can disappear. Your skills don't 💡 @TheGapKing1 #thekingscourt #entrepreneur #ecommerce #business",
-      "estado": "en_stock",
+      "estado": "planificado",
       "fuente": "kc_skills.mp4"
     },
     {
@@ -928,7 +929,8 @@
         35.6
       ],
       "duracion": 18.8,
-      "texto_pantalla": "Find the golden bag before the clock runs out"
+      "texto_pantalla": "Find the golden bag before the clock runs out",
+      "nota": "04-12: la ventana de las 23:00 no se ejecutó (no se publicó; el borrador de Buffer sigue vivo). Se replanifica el 05-12 a las 16:30 con el mismo borrador."
     },
     {
       "id": "SourJacks-06",
@@ -1047,7 +1049,7 @@
       "campaña": "InternetGirl",
       "archivo": "clips/InternetGirl-12.mp4",
       "texto": "Internet Girl live on On The Radar. The last chorus 🔥 @internetgirlmusic #InternetGirl #SoldOut",
-      "estado": "en_stock",
+      "estado": "planificado",
       "fuente": "IG_OTR.mp4",
       "escena": [
         374.0,
@@ -1086,25 +1088,25 @@
     }
   ],
   "dia": {
-    "fecha": "2026-12-04",
+    "fecha": "2026-12-05",
     "plan": [
       {
         "ventana": "13:00",
-        "clip_id": "InternetGirl-11",
-        "campaña": "InternetGirl",
-        "borrador_buffer": "6b127b9d8bc82fb2c61bae53"
+        "clip_id": "KingsCourt-03",
+        "campaña": "KingsCourt",
+        "borrador_buffer": "6b13ec96290714f15317c9fd"
       },
       {
         "ventana": "16:30",
-        "clip_id": "KingsCourt-02",
-        "campaña": "KingsCourt",
-        "borrador_buffer": "6b127b9ed629580522a06008"
-      },
-      {
-        "ventana": "23:00",
         "clip_id": "SourJacks-05",
         "campaña": "SourJacks",
         "borrador_buffer": "6b127b9f573513550140a746"
+      },
+      {
+        "ventana": "23:00",
+        "clip_id": "InternetGirl-12",
+        "campaña": "InternetGirl",
+        "borrador_buffer": "6b13ec9787057e4ad9c986fb"
       }
     ]
   },
@@ -1481,6 +1483,44 @@
       "aprobado": null,
       "pagado": null,
       "nota": "medición tardía (107.5 h): la tarea no se ejecutó entre el 28-11 y el 01-12; mínimo de vistas 1000"
+    },
+    {
+      "clip_id": "SourJacks-04",
+      "campaña": "SourJacks",
+      "formato": "escena",
+      "publicado": "2026-12-02T15:29:44Z",
+      "medido": "2026-12-05T10:51:00Z",
+      "horas": 67.4,
+      "vistas": 507,
+      "likes": 10,
+      "comentarios": 0,
+      "compartidos": 0,
+      "interaccion": 0.0197,
+      "cumple_vistas": false,
+      "cumple_interaccion": true,
+      "envio_estado": "pending/tracking",
+      "aprobado": null,
+      "pagado": null,
+      "nota": "mínimo de vistas 1000"
+    },
+    {
+      "clip_id": "InternetGirl-09",
+      "campaña": "InternetGirl",
+      "formato": "escena",
+      "publicado": "2026-12-02T21:59:25Z",
+      "medido": "2026-12-05T10:51:00Z",
+      "horas": 60.9,
+      "vistas": 654,
+      "likes": 52,
+      "comentarios": 0,
+      "compartidos": 0,
+      "interaccion": 0.0795,
+      "cumple_vistas": false,
+      "cumple_interaccion": null,
+      "envio_estado": "pending/tracking",
+      "aprobado": null,
+      "pagado": null,
+      "nota": "mínimo de vistas 1000"
     }
   ],
   "prueba": {
