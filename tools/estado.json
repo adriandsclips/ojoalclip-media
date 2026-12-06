@@ -11,7 +11,8 @@
  "pages_base": "https://adriandsclips.github.io/ojoalclip-media/",
  "activas": [
   "InternetGirl",
-  "KingsCourt"
+  "KingsCourt",
+  "MasterClass"
  ],
  "reservas": [
   {
@@ -478,6 +479,30 @@
    ],
    "presupuesto": "04-12: 1.563 $ gastados de 2.000 $ (78,2 %); ~437 $ libres; activa, admisión abierta.",
    "presupuesto_05_12": "2.000 $; 1.705 $ gastados (85,3 %), ~295 $ libres. Sale de la rueda al llegar al 90 % (o < 150 $)."
+  },
+  "MasterClass": {
+   "nombre": "MasterClass - Mark Deymaz",
+   "id": "84971292-75ee-428b-9e81-d92b77c00f42",
+   "pago_cpm": 1.0,
+   "idioma": "en",
+   "minimo_vistas": 1000,
+   "minimo_pago_usd": 1.0,
+   "maximo_pago_usd": 250.0,
+   "interaccion_minima": null,
+   "paises": "sin requisito de país ni tarifa por país",
+   "reglas": "Solo material oficial del Drive; caption con 'Mark Deymaz on Other People's Business, MasterClass's podcast', episodio 'Mark Deymaz - Business of Mega Churches', 'Out Now', mención @masterclass; divulgación #Ad sola en su línea justo después del texto y ningún otro hashtag; 'Other People's Business' en caption o texto en pantalla; audio original del podcast, sin música añadida; mín. 10 s; solo inglés; tono curioso, sin burla ni crítica; no mencionar otras marcas; mantener el post 60 días; máx. 10 envíos por usuario. Requiere OAuth de la cuenta (Emma también lo pedía y el envío funcionó).",
+   "fuente": "https://drive.google.com/drive/folders/1Tn5vfdCGeYU9aPI8_DVVvj9swLld9RbB",
+   "brief": "https://docs.google.com/document/d/1n0wcBlBNr5Sq3IKYbsneHYW7cBRtf-22rrkI1rgHdxw",
+   "analisis": {
+    "fecha": "2026-12-06",
+    "presupuesto": "1.000 $; 148 $ gastados (14,8 %), 852 $ libres; lanzada el 03-12; sin fecha de fin visible",
+    "evidencia": "Datos de Content Rewards (métricas de la campaña): 100 envíos aprobados y 148.071 vistas en total, media ≈1.480 vistas por envío aprobado; 49 creadores. No se ha medido aún la mediana ni clippers pequeños en el hashtag (no hay hashtag obligatorio). La media puede estar sesgada por virales.",
+    "motivo": "Mínimo bajo (1.000 vistas = 1 $), sin requisito de país, material en Drive, sin sonido oficial, sin link en bio ni página dedicada."
+   },
+   "subtitulos": true,
+   "texto_y": 300,
+   "max_dur": 60,
+   "usados": []
   }
  },
  "cola": [
@@ -1088,7 +1113,7 @@
    "campaña": "InternetGirl",
    "archivo": "clips/InternetGirl-14.mp4",
    "texto": "Internet Girl live on On The Radar. Wait for the build 📈 @internetgirlmusic #InternetGirl #SoldOut",
-   "estado": "en_stock",
+   "estado": "planificado",
    "fuente": "Internet Girl_YES + Big San Tony_OTR_v1.mp4",
    "escena": [
     298.0,
@@ -1115,9 +1140,10 @@
    },
    {
     "ventana": "23:00",
-    "clip_id": null,
-    "campaña": null,
-    "nota": "hueco: SourJacks sale de la rueda; buscando sustituta"
+    "clip_id": "InternetGirl-14",
+    "campaña": "InternetGirl",
+    "borrador_buffer": "6b1546031c202fc1dc7e997d",
+    "nota": "MasterClass (sustituta de SourJacks) sin cortes: Google Drive bloquea la descarga por cuota ('Quota exceeded'). La cubre la siguiente campaña con stock."
    }
   ]
  },
@@ -1273,6 +1299,11 @@
    "campaña": "SourJacks",
    "fecha": "2026-12-06",
    "motivo": "Sale de la rueda: 94,3 % del presupuesto gastado (1.885 $ gastados) y admisión cerrada (intake closed, motivo 'hold'). Sus clips en stock (06-09) quedan sin usar; los envíos 01-05 siguen en seguimiento."
+  },
+  {
+   "campaña": "MasterClass",
+   "fecha": "2026-12-06",
+   "motivo": "Entra en la rueda sustituyendo a SourJacks: MasterClass - Mark Deymaz (podcast Other People's Business). 1 $/1k, mínimo 1.000 vistas, máx. 250 $, sin requisito de país, 852 $ libres. Evidencia: 100 envíos aprobados con 148k vistas (media ≈1.480)."
   }
  ],
  "criterio": "Desde el 26-11-2026 (tarde): campañas en inglés y español; 2 publicaciones diarias (16:30 y 23:00); prioridad SourJacks; ver tools/AUTOMATIZACION.md (Criterio de campañas, Montaje por escenas, Seguimiento a 72 h).",
@@ -1538,10 +1569,48 @@
    "interaccion": 0.0795,
    "cumple_vistas": false,
    "cumple_interaccion": null,
+   "envio_estado": "rejected/rejected (Minimum payout not met)",
+   "aprobado": false,
+   "pagado": false,
+   "nota": "mínimo de vistas 1000"
+  },
+  {
+   "clip_id": "InternetGirl-10",
+   "campaña": "InternetGirl",
+   "formato": "escena",
+   "publicado": "2026-12-03T16:14:25Z",
+   "medido": "2026-12-06T11:25:00Z",
+   "horas": 67.2,
+   "vistas": 657,
+   "likes": 50,
+   "comentarios": 0,
+   "compartidos": 0,
+   "interaccion": 0.0761,
+   "cumple_vistas": false,
+   "cumple_interaccion": null,
+   "envio_estado": "rejected/rejected (Minimum payout not met, revisado 05-12 18:58 UTC)",
+   "aprobado": false,
+   "pagado": false,
+   "nota": "mínimo de vistas 1000"
+  },
+  {
+   "clip_id": "KingsCourt-01",
+   "campaña": "KingsCourt",
+   "formato": "escena",
+   "publicado": "2026-12-03T21:59:26Z",
+   "medido": "2026-12-06T11:25:00Z",
+   "horas": 61.4,
+   "vistas": 700,
+   "likes": 5,
+   "comentarios": 0,
+   "compartidos": 0,
+   "interaccion": 0.0071,
+   "cumple_vistas": false,
+   "cumple_interaccion": null,
    "envio_estado": "pending/tracking",
    "aprobado": null,
    "pagado": null,
-   "nota": "mínimo de vistas 1000"
+   "nota": "mínimo de vistas 5000"
   }
  ],
  "prueba": {
