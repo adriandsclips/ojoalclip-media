@@ -190,7 +190,7 @@
     "08": "First US tour, no brakes 🚀 @internetgirlmusic #InternetGirl #SoldOut"
    },
    "usados": [],
-   "nota_material": "Los clips 01-10 se hicieron con montajes propios; para reponer usar make_stock (material del Drive).",
+   "nota_material": "Los clips 01-10 se hicieron con montajes propios; para reponer usar make_stock (material del Drive). 06-12: el Drive solo tiene 'Internet Girl_YES + Big San Tony_OTR_v1.mp4' (426 s; parece el mismo que IG_OTR.mp4). 8-205 s: el cantante solo (mismo vocalista que con la banda); 205-415 s con la banda; 415-426 cierre. Cortes 15-16 de la parte en solitario (subidas en 39 s y 135 s).",
    "fuente_antigua": "https://drive.google.com/drive/folders/1Mfd5r-zhrMdhA35e6NwGsUUxdDXfhOwI (ya no vale: desde ~dic solo la actuación OTR)",
    "idioma": "en",
    "minimo_vistas": 1000,
@@ -230,6 +230,16 @@
      "Internet Girl_YES + Big San Tony_OTR_v1.mp4",
      298.0,
      327.0
+    ],
+    [
+     "Internet Girl_YES + Big San Tony_OTR_v1.mp4",
+     34.0,
+     60.0
+    ],
+    [
+     "Internet Girl_YES + Big San Tony_OTR_v1.mp4",
+     131.0,
+     157.0
     ]
    ],
    "presupuesto": "04-12: 14,73 $ gastados de 1.750 $ (0,8 %); activa, admisión abierta; termina el 18-12."
@@ -502,7 +512,8 @@
    "subtitulos": true,
    "texto_y": 300,
    "max_dur": 60,
-   "usados": []
+   "usados": [],
+   "nota_material": "06-12: Drive con 23 vídeos cortos ya editados (temas de megaiglesias). La descarga anónima falla por cuota de Google Drive ('Quota exceeded'; con rangos de 256 KB funciona 1-2 veces y luego se bloquea). Reintentar más tarde con: curl 'https://drive.usercontent.google.com/download?id=ID&export=download&confirm=t'. Elegidos: How Megachurches Make MILLIONS Beyond Donations (1m0N4uT6aAJOZRjjeGklUdUm2p6vVybCF), Pastor Demands $4 Million (1WgfL-kN__rDDkwzzxRepfc0qs_Ao0O9w), Church Tithing 10% vs 2% (1ZfKb9Y5nEZ7P8rC0t3NBquwaoDhr5nw-), Dollar Amount on Attendance (1awPWa40VkCNSOvXK5Zt7Qf7dqRhJNqeQ), FREE Labor Advantage (1VVaxBKG_tJuKju1t_h7PoOcyMaEhcKzP), Don't Disclose Finances (10_pWkfNLcgPspK03USwT3F_LVL3U4dXs), What Makes a MEGACHURCH (1JfDhAmfolu0KJ4fWCtIDbWX7TU3nJzsp). Evitar los de Joel Osteen (brief prohíbe polémica). Caption: texto + salto de línea + '#Ad' + salto + 'Mark Deymaz on Other People's Business, MasterClass's podcast. Mark Deymaz - Business of Mega Churches. Out Now @masterclass' (ningún otro hashtag)."
   }
  },
  "cola": [
@@ -1121,6 +1132,34 @@
    ],
    "duracion": 29.0,
    "texto_pantalla": "wait for the build"
+  },
+  {
+   "id": "InternetGirl-15",
+   "campaña": "InternetGirl",
+   "archivo": "clips/InternetGirl-15.mp4",
+   "texto": "Internet Girl live on On The Radar. Wait for the drop 💥 @internetgirlmusic #InternetGirl #SoldOut",
+   "estado": "en_stock",
+   "fuente": "Internet Girl_YES + Big San Tony_OTR_v1.mp4",
+   "escena": [
+    34.0,
+    60.0
+   ],
+   "duracion": 26.0,
+   "texto_pantalla": "the drop at 5 seconds"
+  },
+  {
+   "id": "InternetGirl-16",
+   "campaña": "InternetGirl",
+   "archivo": "clips/InternetGirl-16.mp4",
+   "texto": "Internet Girl turned On The Radar into a show 🔊 @internetgirlmusic #InternetGirl #SoldOut",
+   "estado": "en_stock",
+   "fuente": "Internet Girl_YES + Big San Tony_OTR_v1.mp4",
+   "escena": [
+    131.0,
+    157.0
+   ],
+   "duracion": 26.0,
+   "texto_pantalla": "this beat switch live is unreal"
   }
  ],
  "dia": {
