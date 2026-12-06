@@ -1126,21 +1126,26 @@
       "tiktok": "https://www.tiktok.com/@ojo.al.clip/video/7716159580534869281",
       "publicado": "2026-12-06T11:59:46Z",
       "limite": "2026-12-06T12:29:46Z",
-      "buffer_post": "6b154e316f7991d6c540cc4b"
+      "buffer_post": "6b154e316f7991d6c540cc4b",
+      "nota": "2026-12-06 23:00: no figura en envíos; campaña activa y admite clips, pero no se pudo borrar: el navegador integrado no tiene sesión iniciada en TikTok. No se borra ni se recupera; pendiente de Adrián."
     },
     {
       "id": "InternetGirl-14",
       "campaña": "InternetGirl",
       "archivo": "clips/InternetGirl-14.mp4",
       "texto": "Internet Girl live on On The Radar. Wait for the build 📈 @internetgirlmusic #InternetGirl #SoldOut",
-      "estado": "planificado",
+      "estado": "publicado",
       "fuente": "Internet Girl_YES + Big San Tony_OTR_v1.mp4",
       "escena": [
         298.0,
         327.0
       ],
       "duracion": 29.0,
-      "texto_pantalla": "wait for the build"
+      "texto_pantalla": "wait for the build",
+      "tiktok": "https://www.tiktok.com/@ojo.al.clip/video/7716314089709980961",
+      "publicado": "2026-12-06T21:59:23Z",
+      "limite": "2026-12-06T22:29:23Z",
+      "buffer_post": "6b15daba16ab0e50cab4494f"
     },
     {
       "id": "InternetGirl-15",
