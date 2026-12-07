@@ -1201,21 +1201,25 @@
    "publicado": "2026-12-07T15:29:16Z",
    "limite": "2026-12-07T15:59:16Z",
    "buffer_post": "6b16d0cb47b9bc0d1dd2d810",
-   "nota": "2026-12-07 17:03: plazo vencido (16:59) y no figura en los envíos de Content Rewards. La ventana de las 23:00 debe aplicar B2."
+   "nota": "2026-12-07 23:00: no figura en envíos; campaña activa y admite clips, pero no se pudo borrar: el navegador integrado no tiene sesión iniciada en TikTok. No se borra ni se recupera; pendiente de Adrián."
   },
   {
    "id": "InternetGirl-16",
    "campaña": "InternetGirl",
    "archivo": "clips/InternetGirl-16.mp4",
    "texto": "Internet Girl turned On The Radar into a show 🔊 @internetgirlmusic #InternetGirl #SoldOut",
-   "estado": "planificado",
+   "estado": "publicado",
    "fuente": "Internet Girl_YES + Big San Tony_OTR_v1.mp4",
    "escena": [
     131.0,
     157.0
    ],
    "duracion": 26.0,
-   "texto_pantalla": "this beat switch live is unreal"
+   "texto_pantalla": "this beat switch live is unreal",
+   "tiktok": "https://www.tiktok.com/@ojo.al.clip/video/7716685432741727527",
+   "publicado": "2026-12-07T22:00:23Z",
+   "limite": "2026-12-07T22:30:23Z",
+   "buffer_post": "6b172c727bfb5b31ef58980f"
   },
   {
    "id": "KingsCourt-07",
