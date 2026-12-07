@@ -908,8 +908,10 @@
    "campaña": "KingsCourt",
    "archivo": "clips/KingsCourt-05.mp4",
    "texto": "He bet his friend he'd make $10K on Fiverr before the course was done 😂 @TheGapKing1 #thekingscourt #entrepreneur #ecommerce #business",
-   "estado": "planificado",
-   "fuente": "kc_fiverr.mp4"
+   "estado": "enviando",
+   "fuente": "kc_fiverr.mp4",
+   "buffer_post": "6b169f928c8d50a793c70b54",
+   "nota": "2026-12-07 13:15: Buffer lleva 15 min en 'sending' (shareNow 12:59) y el vídeo no aparece en el perfil. NO volver a publicar sin comprobar antes get_post y el perfil (riesgo de duplicado)."
   },
   {
    "id": "KingsCourt-06",
