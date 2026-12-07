@@ -911,7 +911,7 @@
    "estado": "enviando",
    "fuente": "kc_fiverr.mp4",
    "buffer_post": "6b169f928c8d50a793c70b54",
-   "nota": "2026-12-07 13:15: Buffer lleva 15 min en 'sending' (shareNow 12:59) y el vídeo no aparece en el perfil. NO volver a publicar sin comprobar antes get_post y el perfil (riesgo de duplicado)."
+   "nota": "2026-12-07 14:11: Buffer sigue en 'sending' desde las 12:59, sin error, y el vídeo no aparece en el perfil. Adrián avisado. La próxima ventana debe comprobar primero este envío: si ya salió, aplicar B6-B9. NO volver a publicar sin comprobar antes get_post y el perfil (riesgo de duplicado)."
   },
   {
    "id": "KingsCourt-06",
