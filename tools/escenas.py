@@ -73,7 +73,12 @@ def transcribir(camp, files):
 def subs(src, ss, dur, path, lang):
     kw = {} if lang == "en" else {"language": lang}
     segs, _ = model(lang).transcribe(audio(src, ss, dur), word_timestamps=True, vad_filter=True, **kw)
-    words = [w for s in segs for w in (s.words or [])]
+    words = []
+    for w in (w for s in segs for w in (s.words or [])):
+        if words and w.word.strip()[:1] == ",":  # cifras partidas por whisper: "$10" + ",000"
+            words[-1].word, words[-1].end = words[-1].word.rstrip() + w.word.strip(), w.end
+        else:
+            words.append(w)
     if not words:
         return None
     t = lambda x: f"0:{int(x // 60):02d}:{x % 60:05.2f}"
