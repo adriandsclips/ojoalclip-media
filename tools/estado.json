@@ -908,10 +908,10 @@
    "campaña": "KingsCourt",
    "archivo": "clips/KingsCourt-05.mp4",
    "texto": "He bet his friend he'd make $10K on Fiverr before the course was done 😂 @TheGapKing1 #thekingscourt #entrepreneur #ecommerce #business",
-   "estado": "enviando",
+   "estado": "en_stock",
    "fuente": "kc_fiverr.mp4",
-   "buffer_post": "6b169f928c8d50a793c70b54",
-   "nota": "2026-12-07 14:11: Buffer sigue en 'sending' desde las 12:59, sin error, y el vídeo no aparece en el perfil. Adrián avisado. La próxima ventana debe comprobar primero este envío: si ya salió, aplicar B6-B9. NO volver a publicar sin comprobar antes get_post y el perfil (riesgo de duplicado)."
+   "nota": "2026-12-07 16:32: Buffer terminó en 'error' (retraso al procesar el vídeo) y el perfil no lo muestra: no se publicó. Vuelve al stock. Borrador disponible: 6b1694b20215682ff0b5ebc7. No reintentar el envío fallido además del borrador (duplicado).",
+   "buffer_post_fallido": "6b169f928c8d50a793c70b54"
   },
   {
    "id": "KingsCourt-06",
@@ -1189,14 +1189,18 @@
    "campaña": "InternetGirl",
    "archivo": "clips/InternetGirl-15.mp4",
    "texto": "Internet Girl live on On The Radar. Wait for the drop 💥 @internetgirlmusic #InternetGirl #SoldOut",
-   "estado": "planificado",
+   "estado": "publicado",
    "fuente": "Internet Girl_YES + Big San Tony_OTR_v1.mp4",
    "escena": [
     34.0,
     60.0
    ],
    "duracion": 26.0,
-   "texto_pantalla": "the drop at 5 seconds"
+   "texto_pantalla": "the drop at 5 seconds",
+   "tiktok": "https://www.tiktok.com/@ojo.al.clip/video/7716584637501328673",
+   "publicado": "2026-12-07T15:29:16Z",
+   "limite": "2026-12-07T15:59:16Z",
+   "buffer_post": "6b16d0cb47b9bc0d1dd2d810"
   },
   {
    "id": "InternetGirl-16",
