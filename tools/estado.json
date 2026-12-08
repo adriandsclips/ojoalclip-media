@@ -936,8 +936,12 @@
    "campaña": "KingsCourt",
    "archivo": "clips/KingsCourt-06.mp4",
    "texto": "The 'just document everything' advice, tested in real life 📱 @TheGapKing1 #thekingscourt #entrepreneur #ecommerce #business",
-   "estado": "planificado",
-   "fuente": "kc_reels.mp4"
+   "estado": "publicado",
+   "fuente": "kc_reels.mp4",
+   "tiktok": "https://www.tiktok.com/@ojo.al.clip/video/7717056134485527847",
+   "publicado": "2026-12-08T21:58:58Z",
+   "limite": "2026-12-08T22:28:58Z",
+   "buffer_post": "6b187da1368c47974a11cba2"
   },
   {
    "id": "SourJacks-01",
@@ -1317,13 +1321,15 @@
     "ventana": "13:00",
     "clip_id": "InternetGirl-17",
     "campaña": "InternetGirl",
-    "borrador_buffer": "6b17d91530bc24b3251b5105"
+    "borrador_buffer": "6b17d91530bc24b3251b5105",
+    "nota": "2026-12-08: no se publicó (la ejecución falló por límite de uso). El borrador de Buffer sigue disponible."
    },
    {
     "ventana": "16:30",
     "clip_id": "KingsCourt-05",
     "campaña": "KingsCourt",
-    "borrador_buffer": "6b1694b20215682ff0b5ebc7"
+    "borrador_buffer": "6b1694b20215682ff0b5ebc7",
+    "nota": "2026-12-08: no se publicó (la ejecución falló por límite de uso). El borrador de Buffer sigue disponible."
    },
    {
     "ventana": "23:00",
