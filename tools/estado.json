@@ -264,7 +264,7 @@
      117.0
     ]
    ],
-   "presupuesto": "07-12: 14,87 $ gastados de 1.750 $ (0,85 %); activa, admisión abierta; termina el 18-12."
+   "presupuesto": "08-12: 14,98 $ gastados de 1.750 $ (0,86 %); activa, admisión abierta; termina el 18-12."
   },
   "Emma": {
    "nombre": "Card Breaks with Emma Roberts | Fanatics Live",
@@ -439,7 +439,7 @@
     "kc_fiverr.mp4",
     "kc_reels.mp4"
    ],
-   "presupuesto": "07-12: 6,87 $ gastados (0,7 %); activa, admisión abierta.",
+   "presupuesto": "08-12: 6,87 $ gastados (0,7 %); activa, admisión abierta.",
    "escenas_usadas": [
     [
      "DaniDuck.mp4",
@@ -548,7 +548,7 @@
    "max_dur": 60,
    "usados": [],
    "nota_material": "06-12: Drive con 23 vídeos cortos ya editados (temas de megaiglesias). La descarga anónima falla por cuota de Google Drive ('Quota exceeded'; con rangos de 256 KB funciona 1-2 veces y luego se bloquea). Reintentar más tarde con: curl 'https://drive.usercontent.google.com/download?id=ID&export=download&confirm=t'. Elegidos: How Megachurches Make MILLIONS Beyond Donations (1m0N4uT6aAJOZRjjeGklUdUm2p6vVybCF), Pastor Demands $4 Million (1WgfL-kN__rDDkwzzxRepfc0qs_Ao0O9w), Church Tithing 10% vs 2% (1ZfKb9Y5nEZ7P8rC0t3NBquwaoDhr5nw-), Dollar Amount on Attendance (1awPWa40VkCNSOvXK5Zt7Qf7dqRhJNqeQ), FREE Labor Advantage (1VVaxBKG_tJuKju1t_h7PoOcyMaEhcKzP), Don't Disclose Finances (10_pWkfNLcgPspK03USwT3F_LVL3U4dXs), What Makes a MEGACHURCH (1JfDhAmfolu0KJ4fWCtIDbWX7TU3nJzsp). Evitar los de Joel Osteen (brief prohíbe polémica). Caption: '<frase del momento>. Mark Deymaz on Other People's Business, MasterClass's podcast (Mark Deymaz - Business of Mega Churches), out now @masterclass' + salto de línea + '#Ad' al final, sola en su línea (es lo primero tras el texto); ningún otro hashtag.",
-   "presupuesto": "07-12: 264,31 $ gastados (26,4 %); activa, admisión abierta, 10 envíos disponibles. Las 7 descargas elegidas siguen dando 'Quota exceeded'."
+   "presupuesto": "08-12: 457,55 $ gastados (45,8 %); activa, admisión abierta, 10 envíos disponibles. Drive sigue con 'Quota exceeded' (15 de 23 vídeos probados)."
   }
  },
  "cola": [
@@ -908,7 +908,7 @@
    "campaña": "KingsCourt",
    "archivo": "clips/KingsCourt-05.mp4",
    "texto": "He bet his friend he'd make $10K on Fiverr before the course was done 😂 @TheGapKing1 #thekingscourt #entrepreneur #ecommerce #business",
-   "estado": "en_stock",
+   "estado": "planificado",
    "fuente": "kc_fiverr.mp4",
    "nota": "2026-12-07 16:32: Buffer terminó en 'error' (retraso al procesar el vídeo) y el perfil no lo muestra: no se publicó. Vuelve al stock. Borrador disponible: 6b1694b20215682ff0b5ebc7. No reintentar el envío fallido además del borrador (duplicado).",
    "buffer_post_fallido": "6b169f928c8d50a793c70b54"
@@ -1240,7 +1240,7 @@
    "campaña": "InternetGirl",
    "archivo": "clips/InternetGirl-17.mp4",
    "texto": "Internet Girl going all in on On The Radar 🟢 @internetgirlmusic #InternetGirl #SoldOut",
-   "estado": "en_stock",
+   "estado": "planificado",
    "fuente": "Internet Girl_YES + Big San Tony_OTR_v1.mp4",
    "escena": [
     62.0,
@@ -1279,26 +1279,25 @@
   }
  ],
  "dia": {
-  "fecha": "2026-12-07",
+  "fecha": "2026-12-08",
   "plan": [
    {
     "ventana": "13:00",
+    "clip_id": "InternetGirl-17",
+    "campaña": "InternetGirl",
+    "borrador_buffer": "6b17d91530bc24b3251b5105"
+   },
+   {
+    "ventana": "16:30",
     "clip_id": "KingsCourt-05",
     "campaña": "KingsCourt",
     "borrador_buffer": "6b1694b20215682ff0b5ebc7"
    },
    {
-    "ventana": "16:30",
-    "clip_id": "InternetGirl-15",
-    "campaña": "InternetGirl",
-    "borrador_buffer": "6b1694b33564661f451f6999",
-    "nota": "MasterClass sigue sin cortes: Google Drive 'Quota exceeded' (07-12). La cubre la siguiente campaña con stock, escena distinta."
-   },
-   {
     "ventana": "23:00",
-    "clip_id": "InternetGirl-16",
-    "campaña": "InternetGirl",
-    "borrador_buffer": "6b1694cb7efd394917f64582"
+    "clip_id": null,
+    "campaña": null,
+    "nota": "hueco; buscando tercera campaña (MasterClass: Drive sin cuota)"
    }
   ]
  },
@@ -1804,6 +1803,63 @@
    "aprobado": null,
    "pagado": null,
    "nota": "mínimo de vistas 5000"
+  },
+  {
+   "clip_id": "KingsCourt-03",
+   "campaña": "KingsCourt",
+   "formato": "escena",
+   "publicado": "2026-12-05T11:59:09Z",
+   "medido": "2026-12-08T10:17:57Z",
+   "horas": 70.3,
+   "vistas": 199,
+   "likes": 1,
+   "comentarios": 0,
+   "compartidos": 0,
+   "interaccion": 0.005,
+   "cumple_vistas": false,
+   "cumple_interaccion": null,
+   "envio_estado": "pending/tracking",
+   "aprobado": null,
+   "pagado": null,
+   "nota": "mínimo de vistas 5000"
+  },
+  {
+   "clip_id": "SourJacks-05",
+   "campaña": "SourJacks",
+   "formato": "escena",
+   "publicado": "2026-12-05T15:29:22Z",
+   "medido": "2026-12-08T10:17:57Z",
+   "horas": 66.8,
+   "vistas": 235,
+   "likes": 0,
+   "comentarios": 0,
+   "compartidos": 0,
+   "interaccion": 0.0,
+   "cumple_vistas": false,
+   "cumple_interaccion": false,
+   "envio_estado": "pending/tracking",
+   "aprobado": null,
+   "pagado": null,
+   "nota": "mínimo de vistas 1000"
+  },
+  {
+   "clip_id": "InternetGirl-12",
+   "campaña": "InternetGirl",
+   "formato": "escena",
+   "publicado": "2026-12-05T21:58:58Z",
+   "medido": "2026-12-08T10:17:57Z",
+   "horas": 60.3,
+   "vistas": 205,
+   "likes": 29,
+   "comentarios": 0,
+   "compartidos": 0,
+   "interaccion": 0.1415,
+   "cumple_vistas": false,
+   "cumple_interaccion": null,
+   "envio_estado": "no enviado (no_entregado)",
+   "aprobado": null,
+   "pagado": null,
+   "nota": "mínimo de vistas 1000"
   }
  ],
  "prueba": {
