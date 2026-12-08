@@ -262,6 +262,11 @@
      "Internet Girl_YES + Big San Tony_OTR_v1.mp4",
      91.0,
      117.0
+    ],
+    [
+     "Internet Girl_YES + Big San Tony_OTR_v1.mp4",
+     158.0,
+     186.0
     ]
    ],
    "presupuesto": "08-12: 14,98 $ gastados de 1.750 $ (0,86 %); activa, admisión abierta; termina el 18-12."
@@ -1276,6 +1281,20 @@
    ],
    "duracion": 26.0,
    "texto_pantalla": "just a mic and all that energy"
+  },
+  {
+   "id": "InternetGirl-19",
+   "campaña": "InternetGirl",
+   "archivo": "clips/InternetGirl-19.mp4",
+   "texto": "Internet Girl live on On The Radar. That pause before the drop 🫨 @internetgirlmusic #InternetGirl #SoldOut",
+   "estado": "en_stock",
+   "fuente": "Internet Girl_YES + Big San Tony_OTR_v1.mp4",
+   "escena": [
+    158.0,
+    186.0
+   ],
+   "duracion": 28.0,
+   "texto_pantalla": "wait for the beat to cut out"
   }
  ],
  "dia": {
