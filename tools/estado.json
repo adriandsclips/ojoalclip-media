@@ -42,6 +42,12 @@
    "nombre": "Adams Out There — Myanmar Travel Documentary",
    "id": "a0458f8f-f182-4639-848a-1b685aa3660d",
    "nota": "PENDIENTE (07-12): no unidos. 2 $/1k, mínimo 3 $ (1.500 vistas), máx. 150 $, 998 $ libres; sin requisito de país, sin preaprobación. Exige @Adamsouttheree y logo de YouTube en pantalla todo el clip, mín. 25 s, inglés. El listado anónimo de su Drive (1DcTW-V9bwefwVOow53fLGB4IOkP7TUD6) sale vacío. Solo 5 envíos aprobados (101k vistas); falta evidencia de clippers pequeños."
+  },
+  {
+   "clave": "HabiroraPFL",
+   "nombre": "Patrick Habirora X Jake Paul Clipping",
+   "id": "f7ac5280-4d8b-4f96-9c49-351a0c1f6477",
+   "nota": "PENDIENTE (08-12): no unidos. Cumple casi todo, pero el material está solo en frame.io (peleas f.io/8JcxI_Jt, B-roll f.io/SCbNvDJx, entrevista f.io/QggHmy73), no en Drive/Dropbox. 1,50 $/1k en Content Rewards (el brief dice 0,50 $), mínimo 1.000 vistas, máx. 300 $, 927 $ libres (54 % gastado), sin requisito de país. 2.211 envíos aprobados y 3,6 M vistas (media ≈1.640; mediana de cuentas pequeñas sin medir). Exige nombrar Patrick Habirora y PFL; en los de Jake Paul, MVP/PFL."
   }
  ],
  "descartadas": {
@@ -84,7 +90,14 @@
   "Full Crate Jam (07-12)": "sonido obligatorio",
   "Alex Trent Book Riffs (07-12)": "música de fondo y B-roll obligatorios; montaje no automatizado",
   "Harry Gold (07-12)": "captación de inversores con promesa de rentabilidad",
-  "My Mini Birthday (07-12)": "dirigida a audiencias de México y Latinoamérica"
+  "My Mini Birthday (07-12)": "dirigida a audiencias de México y Latinoamérica",
+  "Restricted techno (08-12)": "audiencia principal Tier 1-2",
+  "Vans Warped Tour 27 (08-12)": "audiencia mayoritaria Tier 1 según el brief completo",
+  "Willie Oval (08-12)": "hay que excluir a una persona que no podemos identificar con fiabilidad; mínimo 2.000 vistas",
+  "MISFITZ (08-12)": "pide etiqueta de colaboración pagada",
+  "BKB Highlights (08-12)": "preaprobación",
+  "Barshim e Tamberi (08-12)": "audiencia italiana",
+  "Stream House LA / Hoodrich (08-12)": "enlace en bio"
  },
  "campañas": {
   "Madeon": {
@@ -923,7 +936,7 @@
    "campaña": "KingsCourt",
    "archivo": "clips/KingsCourt-06.mp4",
    "texto": "The 'just document everything' advice, tested in real life 📱 @TheGapKing1 #thekingscourt #entrepreneur #ecommerce #business",
-   "estado": "en_stock",
+   "estado": "planificado",
    "fuente": "kc_reels.mp4"
   },
   {
@@ -1314,9 +1327,10 @@
    },
    {
     "ventana": "23:00",
-    "clip_id": null,
-    "campaña": null,
-    "nota": "hueco; buscando tercera campaña (MasterClass: Drive sin cuota)"
+    "clip_id": "KingsCourt-06",
+    "campaña": "KingsCourt",
+    "borrador_buffer": "6b17d9a67bafc6fa27dc6373",
+    "nota": "MasterClass sigue sin cortes (Drive 'Quota exceeded') y ninguna candidata nueva cumple el criterio. Repite KingsCourt con otra escena."
    }
   ]
  },
@@ -1408,7 +1422,7 @@
   {
    "nombre": "Clip JasonTheWeen (SourJacks)",
    "id": "8704ed08-fbc9-4055-8216-47b71ee70503",
-   "motivo": "sale de la rueda el 06-12 (94 % gastado, admisión en pausa); envíos 01-05 en seguimiento"
+   "motivo": "sale de la rueda el 06-12 (94 % gastado, admisión en pausa); envíos 01-05 en seguimiento; 08-12: campaña pausada con el 100 % del presupuesto gastado"
   }
  ],
  "nota_antiguas": "Content Rewards (24-11-2026) no muestra ninguna opción para salir de una campaña ni en la ficha ni en la lista. Se quedan en la lista; revisar si aparece la opción.",
