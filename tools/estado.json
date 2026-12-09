@@ -1282,7 +1282,7 @@
    "campaña": "InternetGirl",
    "archivo": "clips/InternetGirl-17.mp4",
    "texto": "Internet Girl going all in on On The Radar 🟢 @internetgirlmusic #InternetGirl #SoldOut",
-   "estado": "publicado",
+   "estado": "no_entregado",
    "fuente": "Internet Girl_YES + Big San Tony_OTR_v1.mp4",
    "escena": [
     62.0,
@@ -1294,7 +1294,7 @@
    "publicado": "2026-12-09T15:29:28Z",
    "limite": "2026-12-09T15:59:28Z",
    "buffer_post": "6b17d91530bc24b3251b5105",
-   "nota": "09-12 16:30: create_post con draftId ya no acepta assets sin id (upload_asset sin permisos en el conector); se publicó con edit_post del borrador en modo shareNow."
+   "nota": "09-12 16:30: create_post con draftId ya no acepta assets sin id (upload_asset sin permisos en el conector); se publicó con edit_post del borrador en modo shareNow. 17:01: no figura en los envíos de Content Rewards; plazo vencido."
   },
   {
    "id": "KingsCourt-08",
