@@ -1315,28 +1315,25 @@
   }
  ],
  "dia": {
-  "fecha": "2026-12-08",
+  "fecha": "2026-12-09",
   "plan": [
    {
     "ventana": "13:00",
-    "clip_id": "InternetGirl-17",
-    "campaña": "InternetGirl",
-    "borrador_buffer": "6b17d91530bc24b3251b5105",
-    "nota": "2026-12-08: no se publicó (la ejecución falló por límite de uso). El borrador de Buffer sigue disponible."
+    "clip_id": "KingsCourt-05",
+    "campaña": "KingsCourt",
+    "borrador_buffer": "6b1694b20215682ff0b5ebc7"
    },
    {
     "ventana": "16:30",
-    "clip_id": "KingsCourt-05",
-    "campaña": "KingsCourt",
-    "borrador_buffer": "6b1694b20215682ff0b5ebc7",
-    "nota": "2026-12-08: no se publicó (la ejecución falló por límite de uso). El borrador de Buffer sigue disponible."
+    "clip_id": "InternetGirl-17",
+    "campaña": "InternetGirl",
+    "borrador_buffer": "6b17d91530bc24b3251b5105"
    },
    {
     "ventana": "23:00",
-    "clip_id": "KingsCourt-06",
-    "campaña": "KingsCourt",
-    "borrador_buffer": "6b17d9a67bafc6fa27dc6373",
-    "nota": "MasterClass sigue sin cortes (Drive 'Quota exceeded') y ninguna candidata nueva cumple el criterio. Repite KingsCourt con otra escena."
+    "clip_id": null,
+    "campaña": null,
+    "nota": "hueco provisional: preparando corte de MasterClass"
    }
   ]
  },
