@@ -387,7 +387,7 @@
    "pago_cpm": 1.0,
    "reglas": "Campaña abierta (sin preaprobación, sin página dedicada ni bio, sin mínimo de seguidores ni restricción de país). Podcast de ecommerce/emprendimiento de The Gap King: solo material de su Drive (vídeo completo por invitado + transcript + Key Moments). Clip editado de 15 s o más (ideal 15-45), un solo momento, gancho en 1-3 s, subtítulos legibles, sin cambiar el sentido de lo dicho ni inventar citas, sin IA, sin forzar publicidad. Footer persistente y discreto YOUTUBE.COM/@THEGAPKING en todos los clips (marca de la campaña). Caption con @TheGapKing1 en TikTok. Pago $1/1k, mínimo $5 y máximo $100 por clip.",
    "fuente": "https://drive.google.com/drive/folders/1KPc0Nn-cltYHRnHXVoJfB4PrQs1s7Hi4",
-   "nota_material": "Episodios en subcarpetas por invitado (01 Billy Thorpe … 09 Polly). Material preparado a mano en /tmp/oac_src/KingsCourt: cortes kc_<momento>.mp4 del episodio de Billy Thorpe (Drive 10TM3Rx5tiH8-emLR-RnIMla66cpDn9Pj) en los Key Moments, cortados en frase completa. Para reponer: bajar otro episodio con gdown, cortar momentos de su 'Start Here' y añadir grupos. 07-12: cortes 07-08 del episodio de Dani Duck (Drive 1DCcTcCY5EXyDGYrw5kb_B1u6NoSqAxDa, guardado como DaniDuck.mp4; 1716-1758 s pato, 972-1013 s lo perdió todo). Quedan más momentos en su Start Here y 7 episodios sin usar.",
+   "nota_material": "Episodios en subcarpetas por invitado (01 Billy Thorpe … 09 Polly). Material preparado a mano en /tmp/oac_src/KingsCourt: cortes kc_<momento>.mp4 del episodio de Billy Thorpe (Drive 10TM3Rx5tiH8-emLR-RnIMla66cpDn9Pj) en los Key Moments, cortados en frase completa. Para reponer: bajar otro episodio con gdown, cortar momentos de su 'Start Here' y añadir grupos. 07-12: cortes 07-08 del episodio de Dani Duck (Drive 1DCcTcCY5EXyDGYrw5kb_B1u6NoSqAxDa, guardado como DaniDuck.mp4; 1716-1758 s pato, 972-1013 s lo perdió todo). Quedan más momentos en su Start Here y 7 episodios sin usar. 09-12: cortes 09-11 del episodio de Reezy (Drive 1xHM7JjO7KC-gNRKwyulF5HcAPOl0ARxo, guardado como Reezy.mp4): 985-1014 s food stamps a 100k, 938-968 s precio más bajo y 250 libros, 2085-2118 s delegar en VA. Quedan en su Start Here: 04:34 infancia, 11:40 escáneres de libros, 27:17 abuela y silla de ruedas, 38:12.",
    "duracion": 45,
    "max_dur": 45,
    "subtitulos": true,
@@ -468,6 +468,21 @@
      "DaniDuck.mp4",
      971.95,
      1013.3
+    ],
+    [
+     "Reezy.mp4",
+     985.3,
+     1014.1
+    ],
+    [
+     "Reezy.mp4",
+     938.3,
+     967.7
+    ],
+    [
+     "Reezy.mp4",
+     2084.9,
+     2117.9
     ]
    ]
   },
@@ -1312,6 +1327,48 @@
    ],
    "duracion": 28.0,
    "texto_pantalla": "wait for the beat to cut out"
+  },
+  {
+   "id": "KingsCourt-09",
+   "campaña": "KingsCourt",
+   "archivo": "clips/KingsCourt-09.mp4",
+   "texto": "From food banks to $100,000 in the bank in year one, selling used books on Amazon 📚 @TheGapKing1 #thekingscourt #entrepreneur #ecommerce #business",
+   "estado": "en_stock",
+   "fuente": "Reezy.mp4",
+   "escena": [
+    985.3,
+    1014.1
+   ],
+   "duracion": 28.8,
+   "texto_pantalla": "Food stamps to $100K in one year"
+  },
+  {
+   "id": "KingsCourt-10",
+   "campaña": "KingsCourt",
+   "archivo": "clips/KingsCourt-10.mp4",
+   "texto": "One pricing change and he sold 250 books overnight 🤯 @TheGapKing1 #thekingscourt #entrepreneur #ecommerce #business",
+   "estado": "en_stock",
+   "fuente": "Reezy.mp4",
+   "escena": [
+    938.3,
+    967.7
+   ],
+   "duracion": 29.4,
+   "texto_pantalla": "He had 1,000 books listed and barely sold any"
+  },
+  {
+   "id": "KingsCourt-11",
+   "campaña": "KingsCourt",
+   "archivo": "clips/KingsCourt-11.mp4",
+   "texto": "\"You are disrespecting yourself by doing that work\" 💯 @TheGapKing1 #thekingscourt #entrepreneur #ecommerce #business",
+   "estado": "en_stock",
+   "fuente": "Reezy.mp4",
+   "escena": [
+    2084.9,
+    2117.9
+   ],
+   "duracion": 33.0,
+   "texto_pantalla": "Why he stopped doing $4/hour work"
   }
  ],
  "dia": {
