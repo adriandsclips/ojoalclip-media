@@ -947,7 +947,7 @@
       "texto": "He bet his friend he'd make $10K on Fiverr before the course was done 😂 @TheGapKing1 #thekingscourt #entrepreneur #ecommerce #business",
       "estado": "planificado",
       "fuente": "kc_fiverr.mp4",
-      "nota": "2026-12-07: el envío de Buffer 6b169f928c8d50a793c70b54 falló; se usa el borrador 6b1694b20215682ff0b5ebc7. 08-12 no se publicó (ejecución fallida); replanificado el 09-12 a las 13:00. 09-12 13:00: enviado con Buffer (shareNow, post 6b194295374725a8ef2a3c95) a las 12:59; a las 13:14 seguía en 'sending' sin externalLink ni error. Pendiente de confirmar publicación.",
+      "nota": "2026-12-07: el envío de Buffer 6b169f928c8d50a793c70b54 falló; se usa el borrador 6b1694b20215682ff0b5ebc7. 08-12 no se publicó (ejecución fallida); replanificado el 09-12 a las 13:00. 09-12 13:00: enviado con Buffer (shareNow, post 6b194295374725a8ef2a3c95) a las 12:59; a las 13:14 seguía en 'sending' sin externalLink ni error. Pendiente de confirmar publicación. 13:30: sigue en 'sending' (31 min), sin error. No se reintenta para no duplicar; decisión de Adrián.",
       "buffer_post_fallido": "6b169f928c8d50a793c70b54",
       "buffer_post": "6b194295374725a8ef2a3c95"
     },
