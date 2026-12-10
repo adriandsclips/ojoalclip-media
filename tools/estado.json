@@ -1321,14 +1321,19 @@
    "campaña": "InternetGirl",
    "archivo": "clips/InternetGirl-18.mp4",
    "texto": "Internet Girl live on On The Radar. This part though 🎤 @internetgirlmusic #InternetGirl #SoldOut",
-   "estado": "planificado",
+   "estado": "publicado",
    "fuente": "Internet Girl_YES + Big San Tony_OTR_v1.mp4",
    "escena": [
     91.0,
     117.0
    ],
    "duracion": 26.0,
-   "texto_pantalla": "just a mic and all that energy"
+   "texto_pantalla": "just a mic and all that energy",
+   "tiktok": "https://www.tiktok.com/@ojo.al.clip/video/7717723645178694951",
+   "publicado": "2026-12-10T17:09:17Z",
+   "limite": "2026-12-10T17:39:17Z",
+   "buffer_post": "6b1adcb814adb74f92bcda4a",
+   "nota": "Ventana 13:00 ejecutada con retraso: la tarea se disparó a las 18:08 (Madrid); publicado a las 18:09."
   },
   {
    "id": "InternetGirl-19",
