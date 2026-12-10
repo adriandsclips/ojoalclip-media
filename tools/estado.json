@@ -1281,7 +1281,7 @@
    ],
    "duracion": 41.5,
    "texto_pantalla": "The mama duck threw one out of the nest",
-   "nota": "09-12 23:00: no publicado; la ejecución programada llegó el 10-12 a las 10:30 (11,5 h tarde). Sigue planificado con su borrador para una próxima ventana. 10-12: replanificado a las 16:30 del 10-12 con el mismo borrador."
+   "nota": "09-12 23:00: no publicado; la ejecución programada llegó el 10-12 a las 10:30 (11,5 h tarde). Sigue planificado con su borrador para una próxima ventana. 10-12: replanificado a las 16:30 del 10-12 con el mismo borrador. 10-12 16:30 (ejecución a las 18:08): no publicado. Buffer ya no acepta vídeos por URL en create_post (pide asset id) y upload_asset responde que el conector necesita permisos adicionales; el borrador sin assets da 'TikTok posts require at least one image or video'. Pendiente de que Adrián reconecte Buffer."
   },
   {
    "id": "InternetGirl-17",
@@ -1415,7 +1415,7 @@
     "clip_id": "KingsCourt-07",
     "campaña": "KingsCourt",
     "borrador_buffer": "6b193bd941cf361d4b73ca02",
-    "nota": "MasterClass sin cortes (4.º día con Drive en 'Quota exceeded', también con gdown). La cubre KingsCourt con otra escena."
+    "nota": "MasterClass sin cortes (4.º día con Drive en 'Quota exceeded', también con gdown). La cubre KingsCourt con otra escena. | 18:08: no publicado (Buffer pide reconexión para subir vídeos)."
    },
    {
     "ventana": "23:00",
