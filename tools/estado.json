@@ -1416,21 +1416,22 @@
     "ventana": "13:00",
     "clip_id": "KingsCourt-07",
     "campaña": "KingsCourt",
-    "borrador_buffer": "6b193bd941cf361d4b73ca02"
+    "borrador_buffer": "6b193bd941cf361d4b73ca02",
+    "nota": "11-12: cancelado (pausa)."
    },
    {
     "ventana": "16:30",
     "clip_id": "InternetGirl-19",
     "campaña": "InternetGirl",
     "borrador_buffer": "6b1bac20d26164b7b9f3dca5",
-    "nota": "Ventana de MasterClass (rotación KC-MC-IG): MasterClass sin cortes (5.º día con Drive en 'Quota exceeded'); la cubre InternetGirl. Borrador sin vídeo: Buffer pide reconexión."
+    "nota": "Ventana de MasterClass (rotación KC-MC-IG): MasterClass sin cortes (5.º día con Drive en 'Quota exceeded'); la cubre InternetGirl. Borrador sin vídeo: Buffer pide reconexión. | 11-12: cancelado (pausa)."
    },
    {
     "ventana": "23:00",
     "clip_id": "KingsCourt-08",
     "campaña": "KingsCourt",
     "borrador_buffer": "6b1a71539e60d6d5f69475df",
-    "nota": "InternetGirl ya va a las 16:30; KingsCourt repite con otra escena (Dani Duck, 972-1013 s, distinta de la del pato)."
+    "nota": "InternetGirl ya va a las 16:30; KingsCourt repite con otra escena (Dani Duck, 972-1013 s, distinta de la del pato). | 11-12: cancelado (pausa)."
    }
   ]
  },
@@ -2097,5 +2098,9 @@
   "revision_2026_12_02": "12 clips con datos (11 medidos tarde, 5-8 días). Ninguno alcanza el mínimo de vistas de su campaña (máx. 672, SourJacks-01). SourJacks (escenas) es lo mejor: media 462 vistas e interacción 2,9-4,0 % en 01/02 (cumplen 0,75 %), 03 solo 0,4 %. Resto (temas): 270-330 vistas, techo plano ~300. 1 envío aprobado (InternetGirl-02, 300 vistas). No se cumple la condición para proponer 3 ventanas (0 clips con todos los mínimos).",
   "subida_a_3": "2026-12-02: Adrián decide pasar a 3 campañas en la rueda y 3 clips al día (13:00, 16:30, 23:00).",
   "revision_2026_12_11": "14 clips nuevos con datos a 72 h desde la revisión anterior (la de 22 no se hizo). Ninguno alcanza el mínimo de vistas: InternetGirl (8, escenas OTR) mediana ~225, máx. 657, 6 rechazados por mínimo de pago; KingsCourt (4) mediana 209, máx. 700, mínimo 5.000 lejos; SourJacks (2) 507 y 235. Techo de la cuenta ~200-700 vistas en todas las campañas; 1 envío aprobado en total (IG-02). Las escenas no mejoran a los temas de forma clara."
+ },
+ "pausa": {
+  "desde": "2026-12-11",
+  "motivo": "Adrián: 'no está dando resultados, de momento vamos a parar'. Tareas programadas desactivadas (no borradas). No se publica nada."
  }
 }
