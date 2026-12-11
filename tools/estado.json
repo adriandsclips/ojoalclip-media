@@ -291,7 +291,7 @@
      204.8
     ]
    ],
-   "presupuesto": "10-12: 15,03 $ gastados (0,86 %); activa, admisión abierta; termina el 18-12. IG-14 rechazado el 09-12 (minimum payout not met, 234 vistas)."
+   "presupuesto": "11-12: 15,05 $ gastados (0,86 %); activa, admisión abierta; termina el 18-12. IG-16 rechazado el 10-12 (Minimum Payment not met, 190 vistas)."
   },
   "Emma": {
    "nombre": "Card Breaks with Emma Roberts | Fanatics Live",
@@ -466,7 +466,7 @@
     "kc_fiverr.mp4",
     "kc_reels.mp4"
    ],
-   "presupuesto": "10-12: 6,87 $ gastados (0,69 %); activa, admisión abierta.",
+   "presupuesto": "11-12: 6,87 $ gastados (0,69 %); activa, admisión abierta.",
    "escenas_usadas": [
     [
      "DaniDuck.mp4",
@@ -590,7 +590,7 @@
    "max_dur": 60,
    "usados": [],
    "nota_material": "06-12: Drive con 23 vídeos cortos ya editados (temas de megaiglesias). La descarga anónima falla por cuota de Google Drive ('Quota exceeded'; con rangos de 256 KB funciona 1-2 veces y luego se bloquea). Reintentar más tarde con: curl 'https://drive.usercontent.google.com/download?id=ID&export=download&confirm=t'. Elegidos: How Megachurches Make MILLIONS Beyond Donations (1m0N4uT6aAJOZRjjeGklUdUm2p6vVybCF), Pastor Demands $4 Million (1WgfL-kN__rDDkwzzxRepfc0qs_Ao0O9w), Church Tithing 10% vs 2% (1ZfKb9Y5nEZ7P8rC0t3NBquwaoDhr5nw-), Dollar Amount on Attendance (1awPWa40VkCNSOvXK5Zt7Qf7dqRhJNqeQ), FREE Labor Advantage (1VVaxBKG_tJuKju1t_h7PoOcyMaEhcKzP), Don't Disclose Finances (10_pWkfNLcgPspK03USwT3F_LVL3U4dXs), What Makes a MEGACHURCH (1JfDhAmfolu0KJ4fWCtIDbWX7TU3nJzsp). Evitar los de Joel Osteen (brief prohíbe polémica). Caption: '<frase del momento>. Mark Deymaz on Other People's Business, MasterClass's podcast (Mark Deymaz - Business of Mega Churches), out now @masterclass' + salto de línea + '#Ad' al final, sola en su línea (es lo primero tras el texto); ningún otro hashtag.",
-   "presupuesto": "10-12: 374,99 $ gastados (37,5 %); activa, admisión abierta, 10 envíos disponibles. Drive sigue en 'Quota exceeded' (curl y gdown) en los 6 vídeos elegidos."
+   "presupuesto": "11-12: 419,08 $ gastados (41,9 %); activa, admisión abierta, 10 envíos disponibles. Drive sigue en 'Quota exceeded' (5.º día); sin cortes."
   }
  },
  "cola": [
@@ -1281,7 +1281,7 @@
    ],
    "duracion": 41.5,
    "texto_pantalla": "The mama duck threw one out of the nest",
-   "nota": "09-12 23:00: no publicado; la ejecución programada llegó el 10-12 a las 10:30 (11,5 h tarde). Sigue planificado con su borrador para una próxima ventana. 10-12: replanificado a las 16:30 del 10-12 con el mismo borrador. 10-12 16:30 (ejecución a las 18:08): no publicado. Buffer ya no acepta vídeos por URL en create_post (pide asset id) y upload_asset responde que el conector necesita permisos adicionales; el borrador sin assets da 'TikTok posts require at least one image or video'. Pendiente de que Adrián reconecte Buffer."
+   "nota": "09-12 23:00: no publicado; la ejecución programada llegó el 10-12 a las 10:30 (11,5 h tarde). Sigue planificado con su borrador para una próxima ventana. 10-12: replanificado a las 16:30 del 10-12 con el mismo borrador. 10-12 16:30 (ejecución a las 18:08): no publicado. Buffer ya no acepta vídeos por URL en create_post (pide asset id) y upload_asset responde que el conector necesita permisos adicionales; el borrador sin assets da 'TikTok posts require at least one image or video'. Pendiente de que Adrián reconecte Buffer. 11-12: replanificado a las 13:00 con el mismo borrador (tiene el vídeo por URL)."
   },
   {
    "id": "InternetGirl-17",
@@ -1314,7 +1314,8 @@
     1013.3
    ],
    "duracion": 41.3,
-   "texto_pantalla": "Good money in business... then lost everything"
+   "texto_pantalla": "Good money in business... then lost everything",
+   "nota": "11-12: replanificado a las 23:00 con el borrador 6b1a71539e60d6d5f69475df (tiene el vídeo por URL)."
   },
   {
    "id": "InternetGirl-18",
@@ -1340,14 +1341,16 @@
    "campaña": "InternetGirl",
    "archivo": "clips/InternetGirl-19.mp4",
    "texto": "Internet Girl live on On The Radar. That pause before the drop 🫨 @internetgirlmusic #InternetGirl #SoldOut",
-   "estado": "en_stock",
+   "estado": "planificado",
    "fuente": "Internet Girl_YES + Big San Tony_OTR_v1.mp4",
    "escena": [
     158.0,
     186.0
    ],
    "duracion": 28.0,
-   "texto_pantalla": "wait for the beat to cut out"
+   "texto_pantalla": "wait for the beat to cut out",
+   "borrador_buffer": "6b1bac20d26164b7b9f3dca5",
+   "nota": "11-12: borrador creado SIN vídeo (upload_asset sigue pidiendo reconexión de Buffer); hay que añadir el vídeo al publicar."
   },
   {
    "id": "KingsCourt-09",
@@ -1407,27 +1410,27 @@
   }
  ],
  "dia": {
-  "fecha": "2026-12-10",
+  "fecha": "2026-12-11",
   "plan": [
    {
     "ventana": "13:00",
-    "clip_id": "InternetGirl-18",
-    "campaña": "InternetGirl",
-    "borrador_buffer": "6b1a71505249862a54943afd"
+    "clip_id": "KingsCourt-07",
+    "campaña": "KingsCourt",
+    "borrador_buffer": "6b193bd941cf361d4b73ca02"
    },
    {
     "ventana": "16:30",
-    "clip_id": "KingsCourt-07",
-    "campaña": "KingsCourt",
-    "borrador_buffer": "6b193bd941cf361d4b73ca02",
-    "nota": "MasterClass sin cortes (4.º día con Drive en 'Quota exceeded', también con gdown). La cubre KingsCourt con otra escena. | 18:08: no publicado (Buffer pide reconexión para subir vídeos)."
+    "clip_id": "InternetGirl-19",
+    "campaña": "InternetGirl",
+    "borrador_buffer": "6b1bac20d26164b7b9f3dca5",
+    "nota": "Ventana de MasterClass (rotación KC-MC-IG): MasterClass sin cortes (5.º día con Drive en 'Quota exceeded'); la cubre InternetGirl. Borrador sin vídeo: Buffer pide reconexión."
    },
    {
     "ventana": "23:00",
     "clip_id": "KingsCourt-08",
     "campaña": "KingsCourt",
     "borrador_buffer": "6b1a71539e60d6d5f69475df",
-    "nota": "22:59: no publicado (Buffer pide reconexión para subir vídeos; upload_asset rechazado por URL y por archivo; create_post exige asset). Campaña activa y con admisión abierta."
+    "nota": "InternetGirl ya va a las 16:30; KingsCourt repite con otra escena (Dani Duck, 972-1013 s, distinta de la del pato)."
    }
   ]
  },
@@ -2066,6 +2069,24 @@
    "aprobado": null,
    "pagado": null,
    "nota": "mínimo de vistas 1000"
+  },
+  {
+   "clip_id": "InternetGirl-16",
+   "campaña": "InternetGirl",
+   "formato": "escena",
+   "publicado": "2026-12-07T22:00:23Z",
+   "medido": "2026-12-11T07:54:25Z",
+   "horas": 81.9,
+   "vistas": 190,
+   "likes": 29,
+   "comentarios": 0,
+   "compartidos": 0,
+   "interaccion": 0.1526,
+   "cumple_vistas": false,
+   "cumple_interaccion": null,
+   "envio_estado": "rejected/rejected (Minimum Payment not met, revisado 10-12 17:08 UTC)",
+   "aprobado": false,
+   "pagado": null
   }
  ],
  "prueba": {
@@ -2074,6 +2095,7 @@
   "objetivo_revision": 10,
   "condicion_subir_a_3": "≥3 clips con todos los mínimos (vistas e interacción) y ≥1 envío aprobado; solo proponer",
   "revision_2026_12_02": "12 clips con datos (11 medidos tarde, 5-8 días). Ninguno alcanza el mínimo de vistas de su campaña (máx. 672, SourJacks-01). SourJacks (escenas) es lo mejor: media 462 vistas e interacción 2,9-4,0 % en 01/02 (cumplen 0,75 %), 03 solo 0,4 %. Resto (temas): 270-330 vistas, techo plano ~300. 1 envío aprobado (InternetGirl-02, 300 vistas). No se cumple la condición para proponer 3 ventanas (0 clips con todos los mínimos).",
-  "subida_a_3": "2026-12-02: Adrián decide pasar a 3 campañas en la rueda y 3 clips al día (13:00, 16:30, 23:00)."
+  "subida_a_3": "2026-12-02: Adrián decide pasar a 3 campañas en la rueda y 3 clips al día (13:00, 16:30, 23:00).",
+  "revision_2026_12_11": "14 clips nuevos con datos a 72 h desde la revisión anterior (la de 22 no se hizo). Ninguno alcanza el mínimo de vistas: InternetGirl (8, escenas OTR) mediana ~225, máx. 657, 6 rechazados por mínimo de pago; KingsCourt (4) mediana 209, máx. 700, mínimo 5.000 lejos; SourJacks (2) 507 y 235. Techo de la cuenta ~200-700 vistas en todas las campañas; 1 envío aprobado en total (IG-02). Las escenas no mejoran a los temas de forma clara."
  }
 }
